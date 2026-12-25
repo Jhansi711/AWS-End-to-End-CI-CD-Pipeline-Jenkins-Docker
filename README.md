@@ -2,7 +2,7 @@
 
 ![AWS](https://imgur.com/Hk28ffE.png)
 
-**In this blog, we are going to deploy a Java Web app on a Docker Container built on an EC2 Instance through the use of Jenkins.**
+
 
 ### Agenda
 
@@ -516,22 +516,13 @@ Also, we if access our new dockerized app from our browser on port 8087, the res
 
 ## 🛠️ Author & Community  
 
-This project is crafted by **[Harshhaa](https://github.com/NotHarshhaa)** 💡.  
+This project is crafted by **[Jhansi Manupati](https://github.com/Jhansi711)** 💡.  
 I’d love to hear your feedback! Feel free to share your thoughts.  
 
 📧 **Connect with me:**
 
-- **GitHub**: [@NotHarshhaa](https://github.com/NotHarshhaa)  
-- **Blog**: [ProDevOpsGuy](https://blog.prodevopsguytech.com)  
-- **Telegram Community**: [Join Here](https://t.me/prodevopsguy)  
-- **LinkedIn**: [Harshhaa Vardhan Reddy](https://www.linkedin.com/in/harshhaa-vardhan-reddy/)  
+- **GitHub**: [@Jhansi711](https://github.com/Jhansi711)    
+- **LinkedIn**: [Jhansi Manupati](https://www.linkedin.com/in/jhansi-manupati/)  
 
 ---
 
-## ⭐ Support the Project  
-
-If you found this helpful, consider **starring** ⭐ the repository and sharing it with your network! 🚀  
-
-### 📢 Stay Connected  
-
-![Follow Me](https://imgur.com/2j7GSPs.png)  
